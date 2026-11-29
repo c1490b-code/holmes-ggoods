@@ -1,0 +1,14 @@
+[
+  { "id": "snk-001", "name": "Chips Variety Pack (18 ct)", "category": "Snacks",    "price": 12.99 },
+  { "id": "snk-002", "name": "Trail Mix, 1 lb",            "category": "Snacks",    "price": 7.49 },
+  { "id": "bev-001", "name": "Spring Water (24 pk)",       "category": "Drinks",    "price": 5.99 },
+  { "id": "bev-002", "name": "Cold Brew Coffee, 32 oz",    "category": "Drinks",    "price": 6.49 },
+  { "id": "hh-001",  "name": "Paper Towels (6 rolls)",     "category": "Household", "price": 9.99 },
+  { "id": "hh-002",  "name": "Dish Soap, 28 oz",           "category": "Household", "price": 3.99 },
+  { "id": "hh-003",  "name": "Trash Bags, 13 gal (40 ct)", "category": "Household", "price": 8.49 },
+  { "id": "pc-001",  "name": "Toothpaste, 2 pk",           "category": "Personal",  "price": 5.49 },
+  { "id": "pc-002",  "name": "Bar Soap, 6 pk",             "category": "Personal",  "price": 6.99 },
+  { "id": "tec-001", "name": "USB-C Cable, 6 ft",          "category": "Tech",      "price": 9.99 },
+  { "id": "tec-002", "name": "AA Batteries (12 pk)",       "category": "Tech",      "price": 10.99 },
+  { "id": "hw-001",  "name": "Duct Tape, 60 yd",           "category": "Hardware",  "price": 6.49 }
+]

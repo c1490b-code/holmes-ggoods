@@ -1,0 +1,15 @@
+{
+  "city": "Antioch",
+  "state": "CA",
+  "region": "East Contra Costa County",
+  "homeZip": "94531",
+  "deliveryZones": [
+    { "zip": "94531", "area": "Antioch (south)",  "fee": 0.00, "eta": "same day" },
+    { "zip": "94509", "area": "Antioch (north)",  "fee": 0.00, "eta": "same day" },
+    { "zip": "94561", "area": "Oakley",           "fee": 3.99, "eta": "same day" },
+    { "zip": "94565", "area": "Pittsburg / Bay Point", "fee": 4.99, "eta": "same day" },
+    { "zip": "94513", "area": "Brentwood",        "fee": 4.99, "eta": "next day" }
+  ],
+  "freeDeliveryOver": 35,
+  "salesTaxRate": 0.0975
+}

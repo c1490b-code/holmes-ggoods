@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holmes G.Goods · Antioch, CA</title>
+  <meta name="description" content="Holmes G.Goods: everyday general goods delivered around Antioch, CA.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Holmes <span>G.Goods</span></div>
+    <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <section class="hero">
+    <h1>Everyday goods, delivered around Antioch.</h1>
+    <p>Snacks, drinks, household basics and more, brought to your door in East Contra Costa County.</p>
+    <form id="zipForm" class="zip-form">
+      <label for="zip">Check delivery to your ZIP</label>
+      <div class="row">
+        <input id="zip" inputmode="numeric" maxlength="5" placeholder="94531" required>
+        <button type="submit">Check</button>
+      </div>
+      <p id="zipResult" class="zip-result" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <nav id="filters" class="filters"></nav>
+  <main id="grid" class="grid"></main>
+
+  <aside id="cart" class="cart" hidden>
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <ul id="cartItems"></ul>
+    <div class="totals">
+      <div><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+      <div><span>Delivery</span><span id="delivery">Enter ZIP</span></div>
+      <div><span>Tax</span><span id="tax">$0.00</span></div>
+      <div class="grand"><span>Total</span><span id="total">$0.00</span></div>
+    </div>
+    <button id="checkout" class="checkout" disabled>Checkout</button>
+  </aside>
+
+  <footer class="foot">
+    <p>Holmes G.Goods · Serving <span id="areaList"></span></p>
+    <p>&copy; <span id="year"></span> Holmes G.Goods</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
